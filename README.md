@@ -36,6 +36,23 @@ Terminal and leave it open).
 Version 1 was re-encoded to 1080p, 60 fps so the three parts match (the Kafka video is 4K on its own).
 Version 2 joins its two parts without re-encoding, so it is identical in quality to the originals.
 
+## Starter Kit and Agentic Database loops (v3 release)
+
+Three short loops for the Exasol Personal Starter Kit and the Agentic Database story. Each one is a single file
+that plays on repeat: 1920×1080, 30 fps, H.264 MP4 with no audio.
+
+| Loop | What it shows | Length | Size | Download |
+|---|---|---|---|---|
+| **Starter Kit deck** | The value story: one install gets you the database, federation, MCP for AI and live dashboards, with the architecture and a dashboard | 0:46 | 4.3 MB | [Exasol-Starter-Kit-Deck-Loop-1080p.mp4](https://github.com/yuvi-ex/Demo-videos/releases/download/v3/Exasol-Starter-Kit-Deck-Loop-1080p.mp4) |
+| **Starter Kit demo** | The kit in action, chapter by chapter: database, federation to Databricks and Snowflake, add-ons, an AI question answered over MCP with the SQL shown, dashboards | 1:13 | 13 MB | [Exasol-Starter-Kit-Demo-Loop-1080p.mp4](https://github.com/yuvi-ex/Demo-videos/releases/download/v3/Exasol-Starter-Kit-Demo-Loop-1080p.mp4) |
+| **Agentic Database** | Exasol as the agentic database: the gap it closes, MCP for AI agents, federated sources and deployment, as flow diagrams | 0:41 | 3.1 MB | [Exasol-Agentic-Database-Loop-1080p.mp4](https://github.com/yuvi-ex/Demo-videos/releases/download/v3/Exasol-Agentic-Database-Loop-1080p.mp4) |
+
+Download all three from the command line:
+
+```sh
+gh release download v3 --repo yuvi-ex/Demo-videos
+```
+
 ## The separate videos (v1 release)
 
 | Video | Resolution | Length | Size | Download |
